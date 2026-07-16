@@ -10,5 +10,4 @@ def main():
 if __name__ == "__main__":
     main()
     
-    MR SCOT WE REALLY HAVE TO PAY ATTENTION ON THIS CLOUD COMPUTING PROGRAMW IS THAT CLEAR?.
     especially ("cloud computing" "google cloud" "AWS" "EC2" "IAM" "VPC" Docker and Kubernetes)
